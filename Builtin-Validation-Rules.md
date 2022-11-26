@@ -452,7 +452,7 @@ if v.F3 == nil || *v.F3 == 0 {
 </td></tr>
 </tbody></table>
 
-## Max (alias for `gte`)
+## Max (alias for `lte`)
 
 The `max` rule is an alias for `lte`.
 
