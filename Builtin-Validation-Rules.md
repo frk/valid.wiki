@@ -1,5 +1,3 @@
-# Builtin Validation Rules
-
 - [`required`](#required): is required
 - [`notnil`](#not-nil): is not `nil`
 - [`optional`](#optional): is optional
@@ -19,7 +17,7 @@
 - [`enum`](#enum): is one of
 - [`isvalid`](#isvalid-interface): the `IsValid` interface
 
-## Required
+## `required`: is required
 
 The `required` rule can be used to check that a field's *base* value is non-[zero](https://go.dev/ref/spec#The_zero_value).
 
