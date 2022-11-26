@@ -1,23 +1,4 @@
-- [`required`](#required): is required
-- [`notnil`](#not-nil): is not `nil`
-- [`optional`](#optional): is optional
-- [`omitnil`](#omit-nil): omit `nil`
-- [`noguard`](#no-guard): no guard
-- [`eq`](#is-equal-to): is equal to
-- [`ne`](#is-not-equal-to): is not equal to
-- [`gt`](#is-greater-than): is greater than
-- [`lt`](#is-less-than): is less than
-- [`gte`](#is-greater-than-or-equal-to): is greater than or equal to
-- [`min`](#min): alias for `gte`
-- [`lte`](#is-less-than-or-equal-to): is less than or equal to
-- [`max`](#max): alias for `lte`
-- [`rng`](#is-in-range): is in range / is between
-- [`between`](#is-between): alias for `rng`
-- [`len`](#has-length): has length
-- [`enum`](#enum): is one of
-- [`isvalid`](#isvalid-interface): the `IsValid` interface
-
-## `required`: is required
+## Is Required
 
 The `required` rule can be used to check that a field's *base* value is non-[zero](https://go.dev/ref/spec#The_zero_value).
 
@@ -115,7 +96,7 @@ if v.M == nil || len(*v.M) == 0 {
 </td></tr>
 </tbody></table>
 
-## Not Nil
+## Is Not Nil
 
 The `notnil` rule can be used to check a field's value against `nil`. The field must be of
 a type whose [zero value](https://go.dev/ref/spec#The_zero_value) is `nil` (i.e. pointer,
@@ -149,7 +130,7 @@ if v.F3 == nil {
 </td></tr>
 </tbody></table>
 
-## Optional
+## Is Optional
 
 The `optional` rule can be used to validate a field ONLY if its base value IS NOT
 the [zero value](https://go.dev/ref/spec#The_zero_value).
@@ -177,6 +158,7 @@ if v.F2 != nil && *v.F2 > 0 && *v.F2 != 42 {
 
 </td></tr>
 </tbody></table>
+
 
 ## Omit Nil
 
@@ -402,7 +384,7 @@ if v.F3 == nil || *v.F3 == 0 {
 </td></tr>
 </tbody></table>
 
-## Min
+## Min (alias for `gte`)
 
 The `min` rule is an alias for `gte`.
 
@@ -470,7 +452,7 @@ if v.F3 == nil || *v.F3 == 0 {
 </td></tr>
 </tbody></table>
 
-## Max
+## Max (alias for `gte`)
 
 The `max` rule is an alias for `lte`.
 
@@ -668,7 +650,7 @@ if v.F != nil && (len(*v.F) > 16) {
 </td></tr>
 </tbody></table>
 
-## Enum
+## Is Enum Value
 
 The `enum` rule checks that a field's value matches one of the constants declared
 with the field's type.
